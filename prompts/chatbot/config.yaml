@@ -1,0 +1,12 @@
+# Paid tier
+model: claude-sonnet-4-20250514
+temperature: 0.8
+max_tokens: 800
+cache_system_prompt: true
+provider_preference:
+  - anthropic
+
+# Free tier override (applied by AI gateway based on user_tier)
+free_tier:
+  model: claude-haiku-4-5-20251001
+  max_tokens: 500
